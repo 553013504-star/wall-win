@@ -1,0 +1,10 @@
+2026-12-29 21:19:26 launched win v1 screen=2880x1920 host=4459510 hook=True
+2026-12-29 21:19:26 play CCTV-6 电影 src=http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8
+2026-12-29 21:19:27 first frame in 0.9s src=http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8
+2026-12-29 21:19:30 edit mode started
+2026-12-29 21:19:31 edit down (2246,730) hit=0
+2026-12-29 21:19:34 edit mode finished save=True
+2026-12-29 21:19:36 global click in tv n=1
+2026-12-29 21:19:36 global click in tv n=2
+2026-12-29 21:19:37 global click in tv n=3
+2026-12-29 21:19:38 channel menu -> 0
